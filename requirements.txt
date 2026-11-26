@@ -1,0 +1,5 @@
+Django>=5.2,<7
+biopython>=1.85
+reportlab>=4.2
+whitenoise>=6.8
+gunicorn>=23; platform_system != "Windows"
